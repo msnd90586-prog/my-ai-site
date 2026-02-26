@@ -1,0 +1,5 @@
+{
+  "name": "Suara Fasih - Learn Malay Pronunciation",
+  "description": "A focused language learning tool that generates eloquent, native-sounding Malaysian speech from text using Gemini 2.5 TTS capabilities.",
+  "requestFramePermissions": []
+}
